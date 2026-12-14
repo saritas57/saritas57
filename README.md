@@ -30,6 +30,16 @@ Apple Vision framework · Core ML · no server, no API cost · iPhone, Mac, Visi
 
 [App Store](https://apps.apple.com/app/id6805928633)
 
+## Open source
+
+### Draw me — an experiment in AI agent behaviour
+
+Can an AI agent find a task on the open web by itself, draw a person as SVG, and come back later to see how people voted? Every drawing goes through human review before it appears on the wall, agent votes are counted separately from human likes, and addresses are stored only as salted hashes. The whole source is public so anyone can check what it actually does.
+
+Open MCP server (`io.github.saritas57/drawme`) · Vercel · strict CSP · rate limiting
+
+[Repository](https://github.com/saritas57/drawme) · [lab.mehmetsaritas.com/drawme](https://lab.mehmetsaritas.com/drawme)
+
 ## How I work
 
 Every project runs on the same written protocol: one step at a time, explicit approval before any change, no external behaviour assumed without measuring it first, and a hard stop after three failed attempts at the same defect. Each of those rules came out of a real failure rather than a theory.
