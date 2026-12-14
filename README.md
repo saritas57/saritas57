@@ -38,6 +38,8 @@ Can an AI agent find a task on the open web by itself, draw a person as SVG, and
 
 Open MCP server (`io.github.saritas57/drawme`) · Vercel · strict CSP · rate limiting
 
+**Findings:** [Who actually shows up to a public MCP server](https://github.com/saritas57/drawme/blob/main/FINDINGS.md) — two months of logs: 200+ directory bots, hundreds of thousands of polling requests, and one organic user. Updated monthly.
+
 [Repository](https://github.com/saritas57/drawme) · [lab.mehmetsaritas.com/drawme](https://lab.mehmetsaritas.com/drawme)
 
 ## How I work
